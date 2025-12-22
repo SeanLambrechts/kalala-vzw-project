@@ -72,7 +72,7 @@ header {
     }
 }
 
-section {
+.about-us-container {
     background-color: var(--secondary-color);
     padding: 40px;
     color: white;
@@ -109,6 +109,7 @@ section {
         }
 
         .mission-article {
+            margin-bottom: 30px;
             h3 {
                 font-family: var(--font-family-slab);
                 margin-bottom: 10px;
