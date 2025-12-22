@@ -42,16 +42,22 @@ header {
         font-size: 1.2rem;
         display: flex;
         flex-direction: column;
-        gap: 10px;
-        animation: slideIn 2s ease-out;
+        gap: 12px;
+        animation: fadeIn 3s ease-out;
+
+        p {
+            font-family: var(--font-family-slab);
+            font-size: larger;
+            font-weight: 500;
+            animation: fadeIn 4s ease-in;
+        }
     }
 
     img {
+        display: block;
         max-width: 100%;
         height: auto;
-        display: block;
-        margin: 0 auto;
-        animation: fadeIn 4s ease-in;
+        animation: fadeIn 5s ease-out;
     }
 
     .header-icon {
@@ -92,7 +98,7 @@ header {
         transform: translateY(0);
     }
     40% {
-        transform: translateY(-30px);
+        transform: translateY(-20px);
     }
     60% {
         transform: translateY(-15px);
