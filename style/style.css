@@ -3,7 +3,7 @@
 
 :root {
     --primary-color: #010100;
-    --secondary-color: #ff5722;
+    --secondary-color: #883231;
     --header-text-color: #D5BC68;
     --font-family-roboto: 'Roboto', sans-serif;
     --font-family-slab: 'Roboto Slab', serif;
@@ -17,7 +17,6 @@
 }
 
 body {
-    background-color: var(--primary-color);
     position: relative;
 }
 
@@ -64,12 +63,63 @@ header {
         fill: var(--header-text-color);
         width: 30px;
         height: 30px;
-        opacity: 0.7;
+        opacity: 0.8;
         animation:
             fadeIn 5s ease-in,
             bounce 3s infinite;
         position: relative;
         bottom: -2em;
+    }
+}
+
+section {
+    background-color: var(--secondary-color);
+    padding: 40px;
+    color: white;
+
+    .about-us {
+        h2 {
+            font-family: var(--font-family-slab);
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.1rem;
+            line-height: 1.4;
+            margin-bottom: 1rem;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin: 20px auto;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px 2px rgba(0,0,0,0.4);
+        }
+    }
+
+    .mission {
+        margin-top: 30px;
+        h2 {
+            font-family: var(--font-family-slab);
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .mission-article {
+            h3 {
+                font-family: var(--font-family-slab);
+                margin-bottom: 10px;
+            }
+
+            p {
+                font-size: 1.1rem;
+                line-height: 1.4;
+                margin-bottom: 1rem;
+            }
+        }
     }
 }
 
