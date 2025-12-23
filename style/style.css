@@ -198,6 +198,51 @@ header {
     }
 }
 
+.past-event-container {
+    background-color: #010100;
+    color: white;
+    padding: 40px;
+
+    h3 {
+        color: #f2eabf;
+    }
+
+    .img-container-past-events{
+        margin-top: 25px;
+        img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 15px;
+            border-radius: 10px;
+        }
+    }
+
+    .kalala-pastevents-article {
+        margin-top: 25px;
+        font-size: large;
+        position: relative;
+        overflow: hidden;
+
+        img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            position: absolute;
+            z-index: 0;
+            opacity: 0.2;
+
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        p {
+            margin-bottom: 10px;
+        }
+    }
+}
+
 @keyframes slideIn {
     from {
         opacity: 0;
