@@ -408,10 +408,24 @@ footer {
     background-color: #010100;
     color: var(--header-text-color);
     padding: 0 40px;
+    position: relative;
 
     h1 {
         margin-bottom: 10px;
         text-align: center;
+    }
+
+    .scroll-top-icon {
+        position: absolute;
+        top: 90%;
+        left: 85%;
+        transform: translate(-50%, -50%);
+        fill: var(--header-text-color);
+        width: 25px;
+        height: 25px;
+        opacity: 0.8;
+        bottom: -2em;
+        animation: bounce 3s infinite;
     }
 
     .contact-container {
