@@ -609,11 +609,10 @@ footer {
         align-items: center;
         padding: 25px;
 
-
         .about-us {
             width: 80%;
             position: relative;
-            height: 500px;
+            height: px;
             margin-top: 40px;
             margin-bottom: 100px;
 
@@ -824,6 +823,7 @@ footer {
             margin-bottom: 0px;
             text-align: left;
             border-right: solid 2px #d4bd69 ;
+            padding-right: 20px;
 
             ul {
                 flex-direction: row;
