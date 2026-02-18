@@ -74,12 +74,18 @@ const documentLang = () => {
     lang = 'nl';
   }
 
-  if (lang === 'en' && !location.pathname.includes('index_en')) {
-    location.href = 'index_en.html';
+  const path = location.pathname;
+
+  if (lang === 'en' && !path.startsWith('/en')) {
+    location.href = '/en/';
   }
 
-  if (lang === 'fr' && !location.pathname.includes('index_fr')) {
-    location.href = 'index_fr.html';
+  if (lang === 'fr' && !path.startsWith('/fr')) {
+    location.href = '/fr/';
+  }
+
+  if (lang === 'nl' && (path.startsWith('/en') || path.startsWith('/fr'))) {
+    location.href = '/';
   }
 };
 

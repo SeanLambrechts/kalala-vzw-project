@@ -622,7 +622,8 @@ footer {
             }
 
             img {
-                width: 30%;
+                width: clamp(160px, 30%, 350px);
+                height: auto;
                 position: absolute;
                 top: 0;
                 right: 0;
