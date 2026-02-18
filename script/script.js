@@ -68,30 +68,37 @@ const getCookie = (name) => {
 
 const documentLang = () => {
   let lang = getCookie('lang');
-
-  if (!lang) {
-    setCookie('lang', 'nl');
-    lang = 'nl';
-  }
-
   const path = location.pathname;
 
-  if (lang === 'en' && !path.startsWith('/en')) {
-    location.href = '/en/';
+  if (path.startsWith('/en/')) {
+    setCookie('lang', 'en');
+    return;
   }
 
-  if (lang === 'fr' && !path.startsWith('/fr')) {
-    location.href = '/fr/';
+  if (path.startsWith('/fr/')) {
+    setCookie('lang', 'fr');
+    return;
   }
 
-  if (lang === 'nl' && (path.startsWith('/en') || path.startsWith('/fr'))) {
-    location.href = '/';
+  if (path === '/') {
+    setCookie('lang', 'nl');
+    return;
+  }
+
+  if (!lang) return;
+
+  if (path === '/') {
+    if (lang === 'en') location.replace('/en/');
+    if (lang === 'fr') location.replace('/fr/');
   }
 };
 
 const switchDocumentLang = (selectedLang) => {
     setCookie('lang', selectedLang);
-    documentLang();
+
+    if (selectedLang === 'nl') location.replace('/');
+    if (selectedLang === 'en') location.replace('/en/');
+    if (selectedLang === 'fr') location.replace('/fr/');
 };
 
-documentLang();
+window.addEventListener('DOMContentLoaded', documentLang);
