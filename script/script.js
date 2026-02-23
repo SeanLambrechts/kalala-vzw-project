@@ -40,17 +40,17 @@ languageOptions.addEventListener('click', () => {
 });
 
 DutchSelect.addEventListener('click', () => {
-    console.log('click')
+    e.preventDefault();
     switchDocumentLang('nl');
 })
 
-EnglishSelect.addEventListener('click', () => {
-    console.log('click')
+EnglishSelect.addEventListener('click', (e) => {
+    e.preventDefault();
     switchDocumentLang('en');
 })
 
-FrenchSelect.addEventListener('click', () => {
-    console.log('click')
+FrenchSelect.addEventListener('click', (e) => {
+    e.preventDefault();
     switchDocumentLang('fr');
 })
 
