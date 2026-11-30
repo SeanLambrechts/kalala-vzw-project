@@ -555,48 +555,6 @@ footer {
         margin-top: 1rem;
         text-align: center;
     }
-
-    /*
-    .contact {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: space-around;
-        list-style-type: none;
-        gap: 15px;
-
-        li {
-            text-align: center;
-            width: 100%;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-
-            p:first-child {
-                font-weight: 800;
-                color: var(--header-text-color);
-            }
-
-            p {
-                color: white;
-            }
-
-            a {
-                display: block;
-                display: flex;
-                justify-content: center;
-                align-items: center;
-                text-decoration: none;
-                width: 60%;
-                height: 40px;
-                color: white;
-
-                svg {
-                    margin-right: 10px;
-                }
-            }
-        }
-    }*/
 }
 
 /* Desktop media screen*/
