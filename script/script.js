@@ -9,6 +9,9 @@ const DutchSelect = document.querySelector('#dutch-flag')
 const EnglishSelect = document.querySelector('#uk-flag')
 const FrenchSelect = document.querySelector('#french-flag')
 
+const yearTabs = document.querySelectorAll('.year-tab');
+const yearPanels = document.querySelectorAll('.year-panel');
+
 const YEAR = document.querySelector('.year');
 
 const currentYear = new Date().getFullYear();
@@ -100,5 +103,39 @@ const switchDocumentLang = (selectedLang) => {
     if (selectedLang === 'en') location.replace('/en/');
     if (selectedLang === 'fr') location.replace('/fr/');
 };
+
+yearTabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+        const year = tab.dataset.year;
+
+        yearTabs.forEach((t) => {
+            t.classList.toggle('active', t === tab);
+            t.setAttribute('aria-selected', t === tab);
+        });
+
+        yearPanels.forEach((panel) => {
+            panel.hidden = panel.dataset.year !== year;
+        });
+    });
+});
+
+const galleryButtons = document.querySelectorAll('.gallery-open');
+
+galleryButtons.forEach((button) => {
+    button.addEventListener('click', () => {
+        const dialog = document.getElementById(button.dataset.dialog);
+        dialog.showModal();
+    });
+});
+
+const galleries = document.querySelectorAll('.event-gallery');
+
+galleries.forEach((dialog) => {
+    dialog.addEventListener('click', (e) => {
+        if (e.target === dialog) {
+            dialog.close();
+        }
+    });
+});
 
 window.addEventListener('DOMContentLoaded', documentLang);

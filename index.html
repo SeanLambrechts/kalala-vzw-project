@@ -158,39 +158,104 @@
     </div>
     <section class="past-event-container">
         <h2>Vorige Evenementen</h2>
-        <h3>De Afrikaanse warmte</h3>
-        <h3>In het hart van België</h3>
-        <div class="img-container-past-events">
-            <img src="img/festivalkortr.jpg" alt="festival verkoop">
-            <img src="img/bandmusic.jpeg" alt="bandmuziek">
-            <img src="img/EventsPortraitKwanzaaPoster.jpg" alt="flyer">
-            <img src="img/DJPartyMusic.png" alt="flyer poster">
-            <img src="img/flyerIntore.jpg" alt="flyer">
-            <img src="img/tempImage3vcqmK.jpg" alt="">
-            <img src="img/tempImageOuOAdn.jpg" alt="">
-            <img src="img/tempImage5rsD7a.jpg" alt="">
-            <img src="img/tempImagevrcrhO.jpg" alt="">
+        <p class="tagline" >De Afrikaanse warmte</p>
+        <p class="tagline" >In het hart van belgië</p>
+        
+        <div class="year-tabs" role="tablist">
+            <button class="year-tab active" role="tab" aria-selected="true" data-year="2026">2026</button>
+            <button class="year-tab" role="tab" aria-selected="false" data-year="2025">2025</button>
+            <button class="year-tab" role="tab" aria-selected="false" data-year="2024">2024</button>
         </div>
-        <article class="kalala-pastevents-article">
-            <img src="img/colorlogo.png" alt="logo">
-            <h4>Diner gala</h4>
-            <p>19 oktober 2024</p>
-            
-            <h4>West Vlaamse Afrikaans Feest Kortrijk</h4>
-            <p>September 2024</p>
 
-            <h4>Afrika Unity Brugge samenkomst</h4>
-            <p>19 februari 2025</p>
+        <!--- 2026 card section-->
+        <div class="year-panel" role="tabpanel" data-year="2026">
+            <div class="event-grid">
+                <article class="event-card">
+                    <img src="img/vrouwendag-brugge-2026-flyer.jpg" alt="Flyer Vrouwendag Brugge 2026" loading="lazy">
+                    <div class="event-info">
+                        <h3>Internationale Vrouwendag Brugge</h3>
+                        <p class="event-date">8 maart 2026</p>
+                        <p>Activiteiten rond vrouwen, empowerment en verbinding.</p>
+                    </div>
+                </article>
 
-            <h4>Afrobeats Party</h4>
-            <p>29 april 2025</p>
+                <article class="event-card" >
+                <button class="gallery-open" data-dialog="gallery-afrofeest-2026" aria-label="Bekijk alle foto's van Afrofeest Brugge">
+                    <img src="img/afrofeest-brugge-2026-flyer.png" alt="Flyer Afrofeest Brugge 2026" loading="lazy">
+                    <span class="photo-count">+2 foto's</span>
+                </button>
+                <div class="event-info">
+                    <h3>Afrofeest Brugge</h3>
+                    <p class="event-date">5 september 2026</p>
+                    <p>Een feestelijke viering van Afrikaanse culturen, muziek, dans en gastronomie.</p>
+                </div>
+                <dialog class="event-gallery" id="gallery-afrofeest-2026">
+                    <form method="dialog">
+                        <button class="gallery-close" aria-label="Sluiten">
+                            <svg class="close-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293z"/>
+                            </svg>
+                        </button>
+                    </form>
+                    <div class="gallery-strip">
+                        <img src="img/afrofeest-brugge-2026-flyer.png" alt="Flyer Afrofeest Brugge 2026" loading="lazy">
+                        <img src="img/afrofeest-2026-dans.jpg" alt="Dansers op Afrofeest Brugge 2026" loading="lazy">
+                        <img src="img/afrofeest-2026-eten.jpg" alt="Afrikaans buffet op Afrofeest Brugge 2026" loading="lazy">
+                    </div>
+                </dialog>
+            </article>
+            </div>
+        </div>
 
-            <h4>Afrikaweek Brugge</h4>
-            <p>1-7 september 2025</p>
+        
 
-            <h4>Groove for Good party</h4>
-            <p>27 December 2025</p>
-        </article>
+        <!--- 2025 card section -->
+        <div class="year-panel" role="tabpanel" data-year="2025" hidden>
+            <div class="event-grid">
+                <article class="event-card">
+                    <img src="img/DJPartyMusic.png" alt="Flyer Afrikaanse gemeenschap samenkomst" loading="lazy">
+                    <div class="event-info">
+                        <h3>Afrika Unity Brugge samenkomst</h3>
+                        <p class="event-date">19 februari 2025</p>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="date-cover" aria-hidden="true">
+                        <span class="day">29</span>
+                        <span class="month">april</span>
+                    </div>
+                    <div class="event-info">
+                        <h3>Afrobeats Party</h3>
+                        <p class="event-date">29 april 2025</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <!--- 2024 card section -->
+        <div class="year-panel" role="tabpanel" data-year="2024" hidden>
+            <div class="event-grid">
+                <article class="event-card">
+                    <img src="img/DJPartyMusic.png" alt="Flyer Afrikaanse gemeenschap samenkomst" loading="lazy">
+                    <div class="event-info">
+                        <h3>Afrika Unity Brugge samenkomst</h3>
+                        <p class="event-date">19 februari 2025</p>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="date-cover" aria-hidden="true">
+                        <span class="day">29</span>
+                        <span class="month">april</span>
+                    </div>
+                    <div class="event-info">
+                        <h3>Afrobeats Party</h3>
+                        <p class="event-date">29 april 2025</p>
+                    </div>
+                </article>
+            </div>
+        </div>
     </section>
     <div class="section-members-container">
         <div class="team-list-container">
