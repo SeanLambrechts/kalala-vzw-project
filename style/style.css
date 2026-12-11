@@ -724,48 +724,46 @@ footer {
 
         .about-us {
             width: 80%;
-            position: relative;
-            height: px;
-            margin-top: 40px;
-            margin-bottom: 100px;
+            max-width: 1200px;
+            display: grid;
+            grid-template-columns: 3fr, 2fr;
+            column-gap: 60px;
+            align-items: center;
+            margin: 20px 0 60px;
+
+            h2 {
+                grid-column: 1 / -1;
+            }
 
             p {
-                width: 49%;
-                font-size: x-large;
+                grid-column: 1;
+                font-size: 1.25rem;
             }
 
             img {
-                width: clamp(160px, 30%, 350px);
-                height: auto;
-                position: absolute;
-                top: 0;
-                right: 0;
-                transform: translate(-20%, -5%);
+                grid-column: 2;
+                grid-row: 2 / span 3;
+                width: 100%;
+                max-width: 380px;
+                justify-self: center;
             }
         }
 
         .mission {
             width: 80%;
-            display: flex;
-            flex-direction: row;
-            justify-content: space-between;
-            position: relative;
+            max-width: 1200px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px 60px;
 
             h2 {
-                position: absolute;
-                top: -25%;
-                left: 0%;
+                grid-column: 1 / -1;
             }
 
             .mission-article {
-                width: 30%;
-                h3 {
-                    font-size: x-large;
-                }
-
-                p {
-                    font-size: x-large;
-                }
+               h3, p {
+                font-size: 1.25rem;
+               }
             }
         }
     }
