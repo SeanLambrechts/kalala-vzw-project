@@ -344,6 +344,7 @@ header {
             font-family: var(--font-family-slab);
             font-size: 1.1rem;
             cursor: pointer;
+            transition: background-color 0.2s ease, color 0.2s ease;
         }
 
         .year-tab.active {
@@ -354,6 +355,10 @@ header {
 
     .year-panel {
         width: 100%;
+    }
+
+    .year-panel:not([hidden]) {
+        animation: panel-in 0.3s ease-out;
     }
 
     .event-grid {
@@ -490,6 +495,29 @@ header {
                 object-fit: contain;
                 scroll-snap-align: center;
             }
+        }
+    }
+}
+
+@keyframes panel-in {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .past-event-container {
+        .year-tab {
+            transition: none;
+        }
+
+        .year-panel:not([hidden]) {
+            animation: none;
         }
     }
 }
@@ -838,33 +866,6 @@ footer {
 
         h3 {
             text-align: center;
-        }
-
-        .img-container-past-events {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 2rem;
-            place-items: center;
-            padding: 15px;
-             z-index: 2;
-
-            img {
-                width: 95%;
-                height: 95%;
-                object-fit: cover;
-                transition: 1s;
-            }
-
-            img:hover {
-                transform: scale(1.05) translateY(-4px);
-                transition: 1s;
-            }
-        }
-
-        .kalala-pastevents-article {
-            width: 30%;
-            z-index: 1;
-            font-size: larger;
         }
     }
 
