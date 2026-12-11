@@ -239,7 +239,7 @@ header {
         transform: translate(-25%, -50%);
         width: 250%;
         height: auto;
-        opacity: 0.15;
+        opacity: 0.07;
         z-index: 0;
     }
     
@@ -268,6 +268,7 @@ header {
 
         .werking-card {
             background-color: rgba(255, 255, 255, 0.05);
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 10px 2px;
             border-radius: 5px;
             padding: 1rem;
             text-align: left;
@@ -769,62 +770,58 @@ footer {
     }
 
     .projecten-winkel-container {
-        display: flex;
-        flex-direction: row;
-        justify-content: space-around;
-        align-items: baseline;
-        gap: 10px;
+        display: grid;
+        grid-template-columns: 3fr 2fr;
+        gap: 40px;
+        align-items: start;
+        margin: auto;
+        
 
         img {
-            width: 50%;
-            height: auto;
+            width: 40%;
             transform: translate(-50%, -50%);
         }
 
         .projecten-article {
-            width: 51%;
-            height: 100%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
             padding: 20px;
-
-            border-bottom: none;
-            padding-bottom: 0px;
+            border: none;
 
             h2 {
-                width: 100%;
+                grid-column: 1 / -1;
+            }
+
+            .werking-grid {
+                height: 100%;
+            }
+
+            .werking-card {
+                height: 100%;
+                text-align: center;
             }
 
             p {
-                width: 65%;
+                width: auto;
                 font-size: large;
             }
         }
 
         .winkel-article {
-            width: 49%;
-            height: 100%;
             padding: 20px;
-            justify-content: center;
-            align-items: center;
+            margin-top: 0;
 
-            h2 {
-                width: 100%;
-            }
-
-            h3 {
-                width: 65%;
+            p, h3, ul {
+                width: auto;
             }
 
             p {
-                width: 65%;
                 font-size: large;
             }
 
-            ul {
-                width: 60%;
-                
-                li {
-                    font-size: large;
-                }
+            li {
+                font-size: large;
             }
         }
     }
