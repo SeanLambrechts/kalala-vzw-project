@@ -249,7 +249,6 @@ header {
         flex-direction: column;
         align-items: center;
         gap: 10px;
-        border-bottom: #010100 2px solid;
         padding-bottom: 50px;
 
         h2 {
@@ -524,30 +523,42 @@ header {
 
 .section-members-container {
     background-color: var(--secondary-color);
+    padding: 40px 20px;
+
     .team-list-container {
         text-align: center;
+
         h2 {
             padding: 1rem;
             color: #f2eabf;
         }
         .team-list {
-            padding-top: 15px;
-            font-size: larger;
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-around;
-            align-items: center;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+            gap: 15px;
+            max-width: 1000px;
+            margin: 0 auto;
             list-style-type: none;
-            color: #f2eabf;
 
             .team-member {
-                margin-bottom: 35px;
-                width: 55%;
-                text-align: center;
+                padding: 20px;
+                border-radius: 20px;
+                background-color: rgba(0, 0, 0, 0.3);
+                box-shadow: rgba(0, 0, 0, 0.4) 0px 0px 10px 2px;
+                border: 1px solid rgba(242, 234, 191, 0.25);
+                color: #f2eabf;
             }
 
             .name {
-                font-weight: 500;
+                font-family: var(--font-family-slab);
+                font-weight: 700;
+                font-size: 1.15rem;
+                margin-bottom: 4px;
+            }
+
+            .role {
+                color: white;
+                font-size: 0.95rem;
             }
         }
     }
@@ -755,17 +766,16 @@ footer {
             width: 80%;
             max-width: 1200px;
             display: grid;
-            grid-template-columns: 3fr, 2fr;
+            grid-template-columns: 3fr 2fr;
             column-gap: 60px;
             align-items: center;
-            margin: 20px 0 60px;
+            margin: 20px 0 40px;
 
             h2 {
                 grid-column: 1 / -1;
             }
 
             p {
-                grid-column: 1;
                 font-size: 1.25rem;
             }
 
@@ -815,7 +825,6 @@ footer {
             grid-template-columns: 1fr 1fr;
             gap: 15px;
             padding: 20px;
-            border: none;
 
             h2 {
                 grid-column: 1 / -1;
@@ -854,63 +863,42 @@ footer {
         }
     }
 
-    .past-event-container {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        
-        h2 {
-            text-align: center;
-        }
-
-        h3 {
-            text-align: center;
-        }
-    }
-
     .section-members-container {
-        display: flex;
-        justify-content: space-between;
-        padding: 50px;
-
-        .members-photos-container {
-            width: 55%;
-            padding: 0px;
-        }
+        padding: 60px 40px;
 
         .team-list-container {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 40%;
-
             .team-list {
-                width: 95%;
-                height: 80%;
-                justify-content: space-evenly;
-                
-                
+                grid-template-columns: repeat(3, 1fr);   /* 3 + 3 for six people */
+                gap: 20px;
+                max-width: 900px;
+
                 .team-member {
-                    margin-bottom: 0px;
-                    font-size: larger;
-                    width: 35%;
+                    padding: 25px 20px;
+                    transition: border-color 0.2s ease;
+
+                    &:hover {
+                        border-color: var(--header-text-color);
+                    }
                 }
             }
         }
     }
 
     .join-container {
-        justify-content: space-evenly;
-        gap: 1.5rem;
+        padding: 60px 40px;
         
-        h1 {
-            width: 100%;
+        .join-header {
+            max-width: 700px;
+        }
+
+        .join-grid {
+            grid-template-columns: repeat(4, 1fr);
+            max-width: 1200px;
+            margin: 0 auto;
         }
 
         .join-container-article {
-            width: 48%;
-            text-align: center;
+            padding: 25px 20px;
             font-size: larger;
         }
     }
