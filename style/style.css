@@ -268,8 +268,9 @@ header {
         .werking-card {
             background-color: rgba(255, 255, 255, 0.05);
             box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 10px 2px;
-            border: 1px solid rgba(242, 234, 191, 0.25);
-            border-radius: 5px;
+            border: 1px solid rgba(242, 234, 191, 0.12);
+            border-radius: 10px;
+            backdrop-filter: blur(12px) saturate(120%);
             padding: 1rem;
             text-align: left;
 
@@ -543,9 +544,10 @@ header {
 
             .team-member {
                 padding: 20px;
-                border-radius: 20px;
+                border-radius: 10px;
                 background-color: rgba(0, 0, 0, 0.3);
                 box-shadow: rgba(0, 0, 0, 0.4) 0px 0px 10px 2px;
+                backdrop-filter: blur(12px) saturate(120%);
                 border: 1px solid rgba(242, 234, 191, 0.25);
                 color: #f2eabf;
             }
@@ -587,7 +589,7 @@ header {
     .join-grid {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
-        gap: 20px;
+        gap: 40px;
     }
 
     .join-container-article {
