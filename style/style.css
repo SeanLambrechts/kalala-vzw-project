@@ -437,6 +437,22 @@ header {
         border: none;
         background: none;
         cursor: pointer;
+        overflow: hidden;
+
+        img {
+            transition: transform 0.3s ease;
+        }
+
+        &:focus-visible img {
+            transform: scale(1.03);
+        }
+
+        /* only on devices with a mouse, so the zoom doesn't stick after a tap on phones */
+        @media (hover: hover) {
+            &:hover img {
+                transform: scale(1.03);
+            }
+        }
 
         .photo-count {
             position: absolute;
@@ -447,6 +463,9 @@ header {
             background-color: rgba(0, 0, 0, 0.7);
             color: white;
             font-size: 0.85rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
         }
     }
 
@@ -456,10 +475,11 @@ header {
         padding: 5px;
         border-radius: 5px;
         background-color: rgba(0, 0, 0, 0.6);
+        backdrop-filter: blur(12px);
 
         &::backdrop {
             background-color: rgba(0, 0, 0, 0.8);
-            backdrop-filter: blur(8px);
+            backdrop-filter: blur(4px);
         }
 
         .gallery-close {
@@ -476,6 +496,11 @@ header {
             background-color: rgba(0, 0, 0, 0.6);
             color: var(--header-text-color);
             cursor: pointer;
+
+            &:focus-visible {
+                outline: 2px solid var(--header-text-color);
+                outline-offset: 2px;
+            }
 
             svg {
                 display: block;
@@ -520,6 +545,10 @@ header {
 
         .year-panel:not([hidden]) {
             animation: none;
+        }
+
+        .gallery-open img {
+            transition: none;
         }
     }
 }
