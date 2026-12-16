@@ -5,10 +5,6 @@ const languageLabel = document.querySelector('.language-label');
 const languageOptions = document.querySelector('.language-options');
 const languageswitch = document.querySelector('.nav-icon');
 
-const DutchSelect = document.querySelector('#dutch-flag')
-const EnglishSelect = document.querySelector('#uk-flag')
-const FrenchSelect = document.querySelector('#french-flag')
-
 const yearTabs = document.querySelectorAll('.year-tab');
 const yearPanels = document.querySelectorAll('.year-panel');
 
@@ -41,68 +37,6 @@ languageOptions.addEventListener('click', () => {
     languageLabel.style.display = 'flex';
     languageOptions.style.display = 'none';
 });
-
-DutchSelect.addEventListener('click', () => {
-    e.preventDefault();
-    switchDocumentLang('nl');
-})
-
-EnglishSelect.addEventListener('click', (e) => {
-    e.preventDefault();
-    switchDocumentLang('en');
-})
-
-FrenchSelect.addEventListener('click', (e) => {
-    e.preventDefault();
-    switchDocumentLang('fr');
-})
-
-
-const setCookie = (name, value, days = 14) => {
-  document.cookie = `${name}=${value}; Max-Age=${days * 86400}; Path=/; SameSite=Lax`;
-};
-
-const getCookie = (name) => {
-  const match = document.cookie.match(
-    new RegExp('(?:^|; )' + name + '=([^;]*)')
-  );
-  return match ? match[1] : undefined;
-};
-
-const documentLang = () => {
-  let lang = getCookie('lang');
-  const path = location.pathname;
-
-  if (path.startsWith('/en/')) {
-    setCookie('lang', 'en');
-    return;
-  }
-
-  if (path.startsWith('/fr/')) {
-    setCookie('lang', 'fr');
-    return;
-  }
-
-  if (path === '/') {
-    setCookie('lang', 'nl');
-    return;
-  }
-
-  if (!lang) return;
-
-  if (path === '/') {
-    if (lang === 'en') location.replace('/en/');
-    if (lang === 'fr') location.replace('/fr/');
-  }
-};
-
-const switchDocumentLang = (selectedLang) => {
-    setCookie('lang', selectedLang);
-
-    if (selectedLang === 'nl') location.replace('/');
-    if (selectedLang === 'en') location.replace('/en/');
-    if (selectedLang === 'fr') location.replace('/fr/');
-};
 
 yearTabs.forEach((tab) => {
     tab.addEventListener('click', () => {
@@ -137,5 +71,3 @@ galleries.forEach((dialog) => {
         }
     });
 });
-
-window.addEventListener('DOMContentLoaded', documentLang);
